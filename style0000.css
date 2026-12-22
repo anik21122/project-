@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #404046;
+  font-family: "Kalam", cursive;
+  padding: 30px 10px;
+}
+
+.board {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 30px 20px 20px;
+  border: 18px solid #6b4423;
+  border-radius: 12px;
+  background: #c8a263 radial-gradient(#a07c45 1.3px, transparent 1.8px) 0 0 / 14px 14px;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  width: fit-content;
+  margin: 0 auto 45px;
+  padding: 10px 30px;
+  background: white;
+  color: #be1244;
+  font-size: 31px;
+  transform: rotate(-2deg);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, 244px);
+  justify-content: center;
+  gap: 35px;
+}
+
+.card {
+  position: relative;
+  height: 259px;
+  padding: 12px;
+  background: white;
+  text-align: center;
+  box-shadow: 0 7px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* tape */
+.card::before {
+  content: "";
+  position: absolute;
+  top: -14px;
+  left: 77px;
+  width: 90px;
+  height: 28px;
+  background: rgba(255, 250, 205, 0.8);
+}
+
+.photo {
+  width: 220px;
+  height: 200px;
+  background: black;
+}
+
+figcaption {
+  margin-top: 5px;
+  color: #333;
+  font-size: 18px;
+}
+
+.c1 { transform: rotate(-4deg); }
+.c2 { transform: rotate(4deg); }
+.c3 { transform: rotate(2deg); }
+.c4 { transform: rotate(4deg); }
+.c5 { transform: rotate(2deg); }
+
+.note {
+  position: relative;
+  align-self: center;
+  height: 208px;
+  padding: 34px 20px;
+  background: #fef08a;
+  color: #333;
+  transform: rotate(-3deg);
+  box-shadow: 0 7px 14px rgba(0, 0, 0, 0.3);
+}
+
+/* pin */
+.note::before {
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 121px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ff9a9a, #d6293e);
+}
+
+h2 {
+  color: #7c2d12;
+  font-size: 21px;
+  text-decoration: underline wavy #f97316;
+}
+
+ul {
+  margin-top: 8px;
+  padding-left: 20px;
+  line-height: 27px;
+}
+
+li::marker {
+  color: #ea580c;
+}
+
+footer {
+  margin-top: 30px;
+  padding-right: 20px;
+  text-align: right;
+  color: #3b2410;
+  font-size: 18px;
+}
